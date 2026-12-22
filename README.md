@@ -1,0 +1,74 @@
+# irodori-v5-split-dict
+
+[Irodori-TTS](https://github.com/Aratako/Irodori-TTS) v5 専用の語彙分割辞書です。
+v5 が 1 トークンのままではうまく言えない語と、言えるようになる分け方をまとめています。
+
+v5 のトークナイザ（[sbintuitions/modernbert-ja-310m](https://huggingface.co/sbintuitions/modernbert-ja-310m)）は、
+「労働基準監督署」「キン肉マン」のような語を丸ごと 1 トークンにします。学習データにほとんど出てこないトークンは
+読みが崩れやすいので、その語だけを短いトークンに分けて渡します。
+
+```
+キン肉マン → キン | 肉 | マン
+```
+
+## 収録語
+
+1,000 語（日本語 979 語、英字の語 21 語。2026-12-22 時点）
+
+人が耳で確かめたのは一部で、多くは音声認識（ASR）の判定で決めています。おかしな読みがあれば Issue で教えてください。
+
+## ファイルの形式
+
+`v5_token_splits.tsv`（UTF-8、タブ区切り、見出し行なし）
+
+| 列 | 内容 | 例 |
+|---|---|---|
+| 1 | 語 | `キン肉マン` |
+| 2 | 分け方（`\|` 区切り） | `キン\|肉\|マン` |
+| 3 | 確かめ方のメモ | `2026-12-12 分けないと崩れ: …` |
+
+- `#` で始まる行と空行は読み飛ばします。
+- 2 列目をつなげると 1 列目と同じ文字になります。
+- 語も片も、トークナイザの語彙に 1 トークンとしてあるものだけです。
+- メモとコメントにある `work/…` は開発時の作業フォルダで、このリポジトリには含まれません。
+
+## 使い方
+
+文をふつうにトークン化したあと、辞書の語と一致したトークンだけを片に置き換えます。前後のトークンは変えません。
+文字列の置換ではないので、別のトークンの一部になっている語には効きません。
+
+```python
+from pathlib import Path
+
+from tokenizers import Tokenizer
+
+tokenizer = Tokenizer.from_pretrained("sbintuitions/modernbert-ja-310m")
+
+splits = {}
+for line in Path("v5_token_splits.tsv").read_text(encoding="utf-8").splitlines():
+    if line.strip() and not line.startswith("#"):
+        word, pieces = line.split("\t")[:2]
+        splits[tokenizer.token_to_id(word)] = [tokenizer.token_to_id(p) for p in pieces.split("|")]
+
+
+def encode(text):
+    ids = tokenizer.encode(text, add_special_tokens=False).ids
+    return [piece for i in ids for piece in splits.get(i, [i])]
+```
+
+v5 で確かめた辞書です。v4 以前や、別のトークナイザを使うモデルには使わないでください。
+
+## 語を足すとき
+
+`main` は配布する版です。アプリが自動で取得するので、追加や試しは別のブランチで行い、確かめてから `main` に入れてください。
+
+- 入れるのは、分けないと音が崩れ、分けると言えるようになる語だけです。音読み・訓読みの選び違いは対象外です。
+- 分けると別の読みになる語があります（例: `楽天|市場` は「らくてんしじょう」になる）。違う文をいくつか読ませて、分ける前と後を比べてください。
+- 確かめた日と結果を 3 列目に書いてください。
+
+English words are best judged by native speakers. If you find an English word that v5 misreads as a single token,
+issues and pull requests are welcome.
+
+## ライセンス
+
+MIT License（[kataribe](https://github.com/Rose3a/kataribe) で作った辞書を分けたもので、ライセンスも同じです）
