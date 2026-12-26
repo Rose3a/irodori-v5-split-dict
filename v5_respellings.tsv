@@ -109,3 +109,7 @@ imdb	IMDb	2026-12-26 Gemini の判定: 置き換えで英語 2/2・日本語の�
 pokemon	Pokemon	2026-12-26 Gemini の判定: 置き換えで英語 2/2・日本語の文 1/2、置き換え先の学習 100 回以上
 pubmed	PubMed	2026-12-26 Gemini の判定: 置き換えで英語 2/2・日本語の文 1/2、置き換え先の学習 20 回
 samantha	Samantha	2026-12-26 Gemini の判定: 置き換えで英語 2/2・日本語の文 0/2、置き換え先の学習 100 回以上
+# 2026-12-26: 日本語の文の中での読みを kana-whisper で聞き取って決めた（人は聞いていない）。
+STUDIO	Studio	2026-12-26 2 文 × 3 seed: STUDIO は「ストジオ」など 0/6 → Studio は「スタジオ」4/6（つながった語の AndroidStudio では 0/6 → 6/6。studio は 0/6）
+PLAY	Play	2026-12-26 3 seed: PLAY は「フレーイ」など 0/3 → Play は「プレイ」3/3（GOOGLEPLAY でも 0/3 → 3/3）
+UPDATE	update	2026-12-26 3 seed: UPDATE は「ウイフカイト」など 0/3 → update は「アップデート」3/3（Update は 1/3）

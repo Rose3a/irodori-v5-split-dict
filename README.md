@@ -35,7 +35,7 @@ v5 のトークナイザ（[sbintuitions/modernbert-ja-310m](https://huggingface
 
 ## 置き換え表
 
-`v5_respellings.tsv` は、分けても直らない英字の語を、言えるつづりに替えるための表です（106 語）。
+`v5_respellings.tsv` は、分けても直らない英字の語を、言えるつづりに替えるための表です（109 語）。
 
 ```
 GOOGLE → Google
