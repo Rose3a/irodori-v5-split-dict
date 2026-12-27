@@ -1693,3 +1693,33 @@ uuid	UUID	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 �
 WEBPACK	Web|pack	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 YOGA	Yoga	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 YOUTUBE	YouTube	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
+# 2026-12-27 に足した語（counts_0-99.csv 最終落ち穂拾い検証、英語・日本語ともブラインド聴取で 2/2 確認済み）
+CACHE	Cache	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ Cache で EN 2/2・JP 2/2
+csrf	C|S|R|F	2026-12-27 最終スイープ検証: 旧見送り → C|S|R|F で EN 2/2・JP 2/2
+▁DAMAGES	▁damages	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 0/0）→ ▁damages で EN 2/2・▁付き
+dma	DMA	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ DMA で EN 2/2・JP 2/2
+ecb	ECB	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ ECB で EN 2/2・JP 2/2
+GLOBAL	Global	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 1/2, JP 2/2）→ Global で EN 2/2・JP 2/2
+graphql	Graph|Q|L	2026-12-27 最終スイープ検証: 旧見送り → Graph|Q|L で EN 2/2・JP 2/2
+Html	HTML	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ HTML で EN 2/2・JP 2/2
+▁Http	▁HTTP	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 0/0）→ ▁HTTP で EN 2/2・▁付き
+imdb	I|M|D|B	2026-12-27 最終スイープ検証: 旧見送り → I|M|D|B で EN 2/2・JP 2/2
+irq	I|R|Q	2026-12-27 最終スイープ検証: 旧見送り → I|R|Q で EN 2/2・JP 2/2
+javax	Java|X	2026-12-27 最終スイープ検証: 旧見送り → Java|X で EN 2/2・JP 2/2
+▁javax	▁Java|X	2026-12-27 最終スイープ検証: 旧見送り → ▁Java|X で EN 2/2・▁付き
+kyoto	Kyoto	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ Kyoto で EN 2/2・JP 2/2
+MetaData	Meta|Data	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ Meta|Data で EN 2/2・JP 2/2
+Mvc	MVC	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ MVC で EN 2/2・JP 2/2
+▁mysql	▁My|S|Q|L	2026-12-27 最終スイープ検証: 旧見送り → ▁My|S|Q|L で EN 2/2・▁付き
+NULL	Null	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ Null で EN 1/1・JP 2/2
+numpy	Num|Py	2026-12-27 最終スイープ検証: 旧見送り → Num|Py で EN 1/1・JP 2/2
+openapi	Open|API	2026-12-27 最終スイープ検証: 旧見送り → Open|API で EN 2/2・JP 2/2
+openssl	Open|SSL	2026-12-27 最終スイープ検証: 旧見送り → Open|SSL で EN 2/2・JP 2/2
+PARAM	Param	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ Param で EN 2/2・JP 2/2
+Pdf	PDF	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ PDF で EN 2/2・JP 2/2
+PMID	P|M|I|D	2026-12-27 最終スイープ検証: 旧見送り → P|M|I|D で EN 2/2・JP 2/2
+syscall	Sys|call	2026-12-27 最終スイープ検証: 旧見送り → Sys|call で EN 2/2・JP 2/2
+TRACE	trace	2026-12-27 最終スイープ検証: 元の語は崩れ（EN 2/2, JP 2/2）→ trace で EN 2/2・JP 2/2
+Txt	T|X|T	2026-12-27 最終スイープ検証: 旧見送り → T|X|T で EN 2/2・JP 2/2
+Uuid	U|U|I|D	2026-12-27 最終スイープ検証: 旧見送り → U|U|I|D で EN 2/2・JP 2/2
+vhdl	V|H|D|L	2026-12-27 最終スイープ検証: 旧見送り → V|H|D|L で EN 2/2・JP 2/2
