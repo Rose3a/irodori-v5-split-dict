@@ -1635,12 +1635,13 @@ COOKIE	Cookie	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （�
 DEBUG	debug	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 DEFINE	define	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 DEFINED	defined	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
-DELAY	De|lay	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
+DELAY	de|lay	2026-12-27 英 4 文・日 3 文 × seed 2 を ASR 10 個で確認: 英 8/8（旧 De|lay は英語で頭が弱い）
 DESIGN	design	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 DIGITAL	Digital	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 DOCKER	Docker	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 EMAIL	email	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 FIG	Fig	2026-12-27 大文字小文字置換検証R2(alt_case_1tok): EN 2/2・JP 2/2（旧 見送り から救済）
+▁FIG	▁Fig	2026-12-27 英 4 文・日 3 文 × seed 2 を ASR 10 個で確認: 英語の文中は ▁FIG という別のトークンになり、FIG の行が効かないので足す
 firefox	Firefox	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 FOLDER	Fold|er	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
 GALAXY	Galaxy	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
@@ -1648,7 +1649,7 @@ GITHUB	GitHub	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （�
 GOLF	Golf	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 GOOGLE	Google	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 HEX	Hex	2026-12-27 大文字小文字置換検証R2(alt_case_1tok): EN 2/2・JP 2/2（旧 見送り から救済）
-HONDA	Hon|da	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
+HONDA	Honda	2026-12-27 英 4 文・日 3 文 × seed 2 を ASR 10 個で確認: 分けるより Honda への置換が良い（旧 Hon|da は英語で onda）
 HSYNC	H|Sync	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
 INSTANCE	instance	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 jq	JQ	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
@@ -1681,7 +1682,7 @@ SHIFT	Shift	2026-12-27 大文字小文字置換検証R2(alt_case_1tok): EN 2/2�
 SHOWROOM	Show|room	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
 SOFTWARE	Soft|ware	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
 SONY	Sony	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
-sqlite	SQ|Lite	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
+sqlite	S|Q|Lite	2026-12-27 英 4 文・日 3 文 × seed 2 を ASR 10 個で確認: 英 8/8・日 6/6（旧 SQ|Lite は英語で skew light）
 svg	SVG	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 SYNC	Sync	2026-12-27 大文字小文字置換検証R1: EN 2/2・JP 2/2 （旧 見送り から救済）
 TOYOTA	To|yo|ta	2026-12-27 大文字小文字置換検証R2(case_split): EN 2/2・JP 2/2（旧 見送り から救済）
